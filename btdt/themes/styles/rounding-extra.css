@@ -66,8 +66,8 @@
   border-radius: 1rem;
 }
 
-.progress-bar {
-  border-radius: 1rem;
+.progress-bar:last-child {
+  border-radius: 0 1rem 1rem 0;
 }
 
 .input-group > :first-child {
@@ -84,12 +84,30 @@
   border-radius: 1rem;
 }
 
-.pagination .page-link:first-child {
+.page-item:first-child .page-link {
   border-top-left-radius: 0.75rem;
   border-bottom-left-radius: 0.75rem;
 }
 
-.pagination .page-link:last-child {
+.page-item:last-child .page-link {
   border-top-right-radius: 0.75rem;
   border-bottom-right-radius: 0.75rem;
+}
+
+.accordion-item:first-of-type, 
+.accordion-item:first-of-type > .accordion-header .accordion-button{
+	border-radius: 1.25rem 1.25rem 0 0;
+}
+
+.accordion-item:last-of-type,
+.accordion-item:last-of-type > .accordion-header .accordion-button.collapsed {
+	border-radius: 0 0 1.25rem 1.25rem;
+}
+
+.list-group {
+	border-radius: 1.25rem;
+}
+
+.nav-tabs {
+	--bs-nav-tabs-border-radius: 1.25rem;
 }

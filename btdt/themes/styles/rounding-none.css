@@ -26,13 +26,27 @@
   border-radius: 0;
 }
 
-.pagination .page-link {
-  border-radius: 0;
+.page-item:first-child .page-link,
+.page-item:last-child .page-link {
+  border-radius:0px;
 }
+
 
 .form-control-sm,
 .form-control-lg,
 .btn-sm,
 .btn-lg {
   border-radius: 0;
+}
+
+
+.accordion-item:first-of-type, 
+.accordion-item:first-of-type > .accordion-header .accordion-button,
+.accordion-item:last-of-type,
+.accordion-item:last-of-type > .accordion-header .accordion-button.collapsed {
+	border-radius: 0px;
+}
+
+.nav-tabs {
+	--bs-nav-tabs-border-radius: 0px;
 }

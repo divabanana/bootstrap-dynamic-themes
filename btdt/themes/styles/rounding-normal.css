@@ -2,11 +2,11 @@
 /* themes/styles/rounding-normal.css */
 /* Moderate corners: clearer rounding than inherited defaults, below Extra. */
 .navbar {
-  border-radius: var(--bs-border-radius);
+  border-radius: calc(var(--bs-border-radius) + 0.125rem);
 }
 
 .card {
-  border-radius: var(--bs-border-radius);
+  border-radius: calc(var(--bs-border-radius) + 0.125rem);
   overflow: hidden;
 }
 
@@ -42,10 +42,24 @@
 }
 
 .progress,
-.progress-bar,
 .nav-pills .nav-link {
   border-radius: calc(var(--bs-border-radius) + 0.25rem);
 }
+
+.progress-bar:last-child {
+  border-radius: 0 calc(var(--bs-border-radius) + 0.25rem) calc(var(--bs-border-radius) + 0.25rem) 0;
+}
+
+.page-item:first-child .page-link {
+  border-top-left-radius: calc(var(--bs-border-radius) + 0.125rem);
+  border-bottom-left-radius: calc(var(--bs-border-radius) + 0.125rem);
+}
+
+.page-item:last-child .page-link {
+  border-top-right-radius: calc(var(--bs-border-radius) + 0.125rem);
+  border-bottom-right-radius: calc(var(--bs-border-radius) + 0.125rem);
+}
+
 
 .input-group > :first-child {
   border-top-left-radius: calc(var(--bs-border-radius) + 0.125rem);
@@ -55,4 +69,21 @@
 .input-group > :last-child {
   border-top-right-radius: calc(var(--bs-border-radius) + 0.125rem);
   border-bottom-right-radius: calc(var(--bs-border-radius) + 0.125rem);
+}
+
+.accordion-item:first-of-type, 
+.accordion-item:first-of-type > .accordion-header .accordion-button{
+	border-radius: calc(var(--bs-border-radius) + 0.125rem) calc(var(--bs-border-radius) + 0.125rem) 0 0;
+}
+
+.accordion-item:last-of-type {
+	border-radius: 0 0 calc(var(--bs-border-radius) + 0.125rem) calc(var(--bs-border-radius) + 0.125rem);
+}
+
+.list-group {
+	border-radius: calc(var(--bs-border-radius) + 0.125rem);
+}
+
+.nav-tabs {
+	--bs-nav-tabs-border-radius: calc(var(--bs-border-radius) + 0.125rem);
 }
